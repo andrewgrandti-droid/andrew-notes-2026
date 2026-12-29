@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//placeholder//EN
+BEGIN:VEVENT
+UID:placeholder-0@example.com
+DTSTAMP:20261229T081756Z
+DTSTART:20261229T100000
+DTEND:20261229T103000
+SUMMARY:範例會議 (之後會被你匯出的真實行事曆取代)
+DESCRIPTION:這是佔位用的範例事件。從 Thunderbird 匯出你的行事曆、上傳到這個 repo 蓋掉 calendar.ics 之後，這筆就會被換成你真正的會議。
+END:VEVENT
+END:VCALENDAR
