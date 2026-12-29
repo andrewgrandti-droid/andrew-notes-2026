@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>我的行事曆</title>
+
+<!-- iPhone加入主畫面設定：全螢幕、無瀏覽器網址列 -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="行事曆">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" href="icon.png">
+
+<script src="vendor/ical.js"></script>
+<script src="vendor/fullcalendar.js"></script>
+<script src="vendor/fullcalendar-icalendar.js"></script>
+
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f5f5f7;
+    --card-bg: #ffffff;
+    --text: #1d1d1f;
+    --muted: #6e6e73;
+    --accent: #0a84ff;
+    --border: #e5e5ea;
+    --today-bg: #eaf3ff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #000000;
+      --card-bg: #1c1c1e;
+      --text: #f5f5f7;
+      --muted: #9a9aa0;
+      --accent: #409cff;
+      --border: #2c2c2e;
+      --today-bg: #10243d;
+    }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Helvetica Neue", Arial, sans-serif;
+    height: 100%;
+  }
+  #topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px 10px;
+    padding: calc(env(safe-area-inset-top) + 10px) 16px 10px;
+    background: var(--bg);
+    border-bottom: 1px solid var(--border);
+  }
+  #topbar h1 { font-size: 17px; margin: 0; font-weight: 600; white-space: nowrap; }
+  #status { font-size: 12px; color: var(--muted); white-space: nowrap; }
+  #refreshBtn {
+    border: none;
+    background: var(--accent);
+    color: white;
+    font-size: 13px;
+    padding: 6px 12px;
+    border-radius: 14px;
+  }
+  #refreshBtn:active { opacity: 0.6; }
+  #cal-wrap { padding: 8px 10px 24px; max-width: 900px; margin: 0 auto; }
+
+  .fc { font-size: 13px; }
+  .fc .fc-toolbar { flex-wrap: wrap; gap: 8px; }
+  .fc .fc-toolbar-title { font-size: 16px; }
+  .fc .fc-button {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    color: var(--text);
+    box-shadow: none;
+  }
+  .fc .fc-button-primary:not(:disabled).fc-button-active,
+  .fc .fc-button-primary:not(:disabled):active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+  }
+  .fc-theme-standard td, .fc-theme-standard th { border-color: var(--border); }
+  .fc-daygrid-day.fc-day-today, .fc-timegrid-col.fc-day-today { background: var(--today-bg) !important; }
+  .fc-list-day-cushion { background: var(--card-bg) !important; }
+  .fc-list-event:hover td { background: var(--today-bg) !important; }
+  .fc-event { cursor: pointer; }
+  .fc-list-event-title a { color: var(--text); text-decoration: none; }
+  .fc-list-event-time { color: var(--muted); }
+
+  #detail {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    display: none;
+    align-items: flex-end;
+    z-index: 100;
+  }
+  #detail.show { display: flex; }
+  #detail-card {
+    background: var(--card-bg);
+    width: 100%;
+    border-radius: 16px 16px 0 0;
+    padding: 20px 20px calc(env(safe-area-inset-bottom) + 20px);
+    max-height: 70vh;
+    overflow-y: auto;
+  }
+  #detail-card h2 { margin: 0 0 8px; font-size: 18px; }
+  #detail-card .row { margin: 6px 0; font-size: 14px; color: var(--muted); }
+  #detail-card .row b { color: var(--text); font-weight: 500; }
+  #detail-card a { color: var(--accent); word-break: break-all; }
+  #detail-close {
+    display: block;
+    margin: 16px auto 0;
+    border: none;
+    background: var(--border);
+    color: var(--text);
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+
+<div id="topbar">
+  <h1>📅 我的行事曆</h1>
+  <div style="display:flex; align-items:center; gap:10px;">
+    <span id="status">載入中…</span>
+    <button id="refreshBtn">重新整理</button>
+  </div>
+</div>
+
+<div id="cal-wrap">
+  <div id="calendar"></div>
+</div>
+
+<div id="detail">
+  <div id="detail-card">
+    <h2 id="d-title"></h2>
+    <div class="row" id="d-time"></div>
+    <div class="row" id="d-location" style="display:none;"></div>
+    <div class="row" id="d-desc" style="display:none; white-space:pre-wrap;"></div>
+    <button id="detail-close">關閉</button>
+  </div>
+</div>
+
+<script>
+  // calendar.ics 跟 index.html 放在同一個 GitHub repo 裡。
+  // 每次從 Thunderbird 手動匯出新的行事曆後，到 GitHub 網頁上傳同名檔案覆蓋掉它就會更新。
+  var ICS_URL = 'calendar.ics';
+
+  document.addEventListener('DOMContentLoaded', function () {
+    var calendarEl = document.getElementById('calendar');
+    var statusEl = document.getElementById('status');
+
+    var calendar = new FullCalendar.Calendar(calendarEl, {
+      initialView: window.innerWidth < 600 ? 'listWeek' : 'dayGridMonth',
+      height: 'auto',
+      locale: 'zh-tw',
+      firstDay: 1,
+      headerToolbar: {
+        left: 'prev,next today',
+        center: 'title',
+        right: 'dayGridMonth,timeGridWeek,listWeek'
+      },
+      buttonText: { today: '今天', month: '月', week: '週', list: '清單' },
+      noEventsText: '這段期間沒有安排的會議',
+      eventSources: [
+        {
+          url: ICS_URL,
+          format: 'ics'
+        }
+      ],
+      loading: function (isLoading) {
+        statusEl.textContent = isLoading ? '同步中…' : '最後更新：' + new Date().toLocaleString('zh-TW', { hour12: false });
+      },
+      eventClick: function (info) {
+        info.jsEvent.preventDefault();
+        var e = info.event;
+        document.getElementById('d-title').textContent = e.title || '(無標題)';
+
+        var fmt = function (d) {
+          return d ? d.toLocaleString('zh-TW', { hour12: false }) : '';
+        };
+        var timeText = e.allDay
+          ? '全天'
+          : fmt(e.start) + (e.end ? '  →  ' + fmt(e.end) : '');
+        document.getElementById('d-time').innerHTML = '<b>時間：</b>' + timeText;
+
+        var loc = e.extendedProps.location;
+        var locEl = document.getElementById('d-location');
+        if (loc) {
+          locEl.style.display = '';
+          locEl.innerHTML = '<b>地點/連結：</b>' + linkify(loc);
+        } else {
+          locEl.style.display = 'none';
+        }
+
+        var desc = e.extendedProps.description;
+        var descEl = document.getElementById('d-desc');
+        if (desc) {
+          descEl.style.display = '';
+          descEl.innerHTML = '<b>備註：</b>\n' + linkify(desc);
+        } else {
+          descEl.style.display = 'none';
+        }
+
+        document.getElementById('detail').classList.add('show');
+      }
+    });
+
+    function linkify(text) {
+      var escaped = text.replace(/[&<>]/g, function (c) {
+        return { '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c];
+      });
+      return escaped.replace(/(https?:\/\/[^\s]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
+    }
+
+    calendar.render();
+
+    document.getElementById('detail-close').addEventListener('click', function () {
+      document.getElementById('detail').classList.remove('show');
+    });
+    document.getElementById('detail').addEventListener('click', function (ev) {
+      if (ev.target.id === 'detail') ev.currentTarget.classList.remove('show');
+    });
+
+    document.getElementById('refreshBtn').addEventListener('click', function () {
+      calendar.refetchEvents();
+    });
+
+    setInterval(function () {
+      calendar.refetchEvents();
+    }, 5 * 60 * 1000);
+
+    document.addEventListener('visibilitychange', function () {
+      if (document.visibilityState === 'visible') calendar.refetchEvents();
+    });
+  });
+</script>
+
+</body>
+</html>
