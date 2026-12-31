@@ -14237,4 +14237,79 @@ X-MOZ-INVITED-ATTENDEE:mailto:andrewchiu@grandti.com.tw
 X-MOZ-RECEIVED-SEQUENCE:0
 X-MOZ-RECEIVED-DTSTAMP:20261231T010245Z
 END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261231T015505Z
+DTSTAMP:20261231T015505Z
+UID:040000008200E00074C5B7101A82E00800000000B16CFBBDC798DD01000000000000000
+ 01000000078A7FF86C7657349B168BF165909FAFD
+SUMMARY:Exostiv Labs Introduction & Blade Demo for Kneron
+PRIORITY:5
+STATUS:CONFIRMED
+ORGANIZER;CN=GTI盟佳科技:mailto:GTI@gtimembers.onmicrosoft.com
+ATTENDEE;RSVP=TRUE;CN=wythe.lin@kneron.us;PARTSTAT=NEEDS-ACTION;ROLE=REQ-PA
+ RTICIPANT:mailto:wythe.lin@kneron.us
+ATTENDEE;RSVP=TRUE;CN=ronnie.chiang@kneron.us;PARTSTAT=NEEDS-ACTION;ROLE=RE
+ Q-PARTICIPANT:mailto:ronnie.chiang@kneron.us
+ATTENDEE;RSVP=TRUE;CN=frederic.leens@exostivlabs.com;PARTSTAT=NEEDS-ACTION;
+ ROLE=REQ-PARTICIPANT:mailto:frederic.leens@exostivlabs.com
+ATTENDEE;RSVP=TRUE;CN=meganchen;PARTSTAT=NEEDS-ACTION;ROLE=REQ-PARTICIPANT:
+ mailto:meganchen@grandti.com.tw
+ATTENDEE;RSVP=TRUE;CN=andrewchiu;PARTSTAT=ACCEPTED;ROLE=REQ-PARTICIPANT:mai
+ lto:andrewchiu@grandti.com.tw
+ATTENDEE;RSVP=TRUE;CN=clking;PARTSTAT=NEEDS-ACTION;ROLE=OPT-PARTICIPANT:mai
+ lto:clking@grandti.com.tw
+DTSTART;TZID=Taipei Standard Time:20270114T150000
+DTEND;TZID=Taipei Standard Time:20270114T160000
+DESCRIPTION;LANGUAGE=zh-TW:\n______________________________________________
+ __________________________________\nMicrosoft Teams 會議\n加入: https:/
+ /teams.microsoft.com/meet/42716155647561?p=aIWVAUDvllN7XUjElx\n會議識別
+ 碼: 427 161 556 475 61\n密碼: Tu6Tq3wp\n________________________________
+ \n需要協助嗎?<https://aka.ms/JoinTeamsMeeting?omkt=zh-TW> | 系統參
+ 考<https://teams.microsoft.com/l/meetup-join/19%3ameeting_ODJiMDBlYzctMWU2
+ ZC00NWU5LTk3NmItZDIwM2JiMmU5N2Nk%40thread.v2/0?context=%7b%22Tid%22%3a%22ec
+ f47a20-4e1b-46a8-830c-e334a7fef834%22%2c%22Oid%22%3a%226de41ef9-15fe-40bd-8
+ a22-b4bbc25f2a1b%22%7d>\n針對召集人: 會議選項<https://teams.micros
+ oft.com/meetingOptions/?organizerId=6de41ef9-15fe-40bd-8a22-b4bbc25f2a1b&te
+ nantId=ecf47a20-4e1b-46a8-830c-e334a7fef834&threadId=19_meeting_ODJiMDBlYzc
+ tMWU2ZC00NWU5LTk3NmItZDIwM2JiMmU5N2Nk@thread.v2&messageId=0&language=zh-TW>
+ \n_________________________________________________________________________
+ _______\n
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:1
+LOCATION;LANGUAGE=zh-TW:Microsoft Teams 會議
+X-MICROSOFT-CDO-APPT-SEQUENCE:1
+X-MICROSOFT-CDO-OWNERAPPTID:2125266268
+X-MICROSOFT-CDO-BUSYSTATUS:TENTATIVE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-ONLINEMEETINGINFORMATION:{"OnlineMeetingChannelId":null\,"Onlin
+ eMeetingProvider":3}
+X-MICROSOFT-SKYPETEAMSMEETINGURL:https://teams.microsoft.com/l/meetup-join/
+ 19%3ameeting_ODJiMDBlYzctMWU2ZC00NWU5LTk3NmItZDIwM2JiMmU5N2Nk%40thread.v2/0
+ ?context=%7b%22Tid%22%3a%22ecf47a20-4e1b-46a8-830c-e334a7fef834%22%2c%22Oid
+ %22%3a%226de41ef9-15fe-40bd-8a22-b4bbc25f2a1b%22%7d
+X-MICROSOFT-SCHEDULINGSERVICEUPDATEURL:https://api.scheduler.teams.microsof
+ t.com/teams/ecf47a20-4e1b-46a8-830c-e334a7fef834/6de41ef9-15fe-40bd-8a22-b4
+ bbc25f2a1b/19_meeting_ODJiMDBlYzctMWU2ZC00NWU5LTk3NmItZDIwM2JiMmU5N2Nk@thre
+ ad.v2/0
+X-MICROSOFT-SKYPETEAMSPROPERTIES:{"cid":"19:meeting_ODJiMDBlYzctMWU2ZC00NWU
+ 5LTk3NmItZDIwM2JiMmU5N2Nk@thread.v2"\,"rid":0\,"mid":0\,"uid":null\,"privat
+ e":true\,"type":0}
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:TRUE
+X-MICROSOFT-LOCATIONDISPLAYNAME:Microsoft Teams 會議
+X-MICROSOFT-LOCATIONSOURCE:None
+X-MICROSOFT-LOCATIONS:[{"DisplayName":"Microsoft Teams 會議"\,"LocationAn
+ notation":""\,"LocationUri":""\,"LocationStreet":""\,"LocationCity":""\,"Lo
+ cationState":""\,"LocationCountry":""\,"LocationPostalCode":""\,"LocationFu
+ llAddress":""}]
+X-MOZ-INVITED-ATTENDEE:mailto:andrewchiu@grandti.com.tw
+X-MOZ-RECEIVED-SEQUENCE:1
+X-MOZ-RECEIVED-DTSTAMP:20261231T013921Z
+END:VEVENT
 END:VCALENDAR
