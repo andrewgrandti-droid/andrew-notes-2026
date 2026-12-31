@@ -13966,4 +13966,243 @@ X-MOZ-RECEIVED-SEQUENCE:1797995646
 X-MOZ-RECEIVED-DTSTAMP:20261223T031406Z
 X-MOZ-GENERATION:3
 END:VEVENT
+BEGIN:VEVENT
+CREATED:20261230T054908Z
+LAST-MODIFIED:20261231T005928Z
+DTSTAMP:20261231T005928Z
+UID:c0502c99-4aa6-42f0-82b4-65cdc1393bc9
+SUMMARY:Con-call with UJ _Outsourcing Agreement and Payment status
+ORGANIZER;PARTSTAT=NEEDS-ACTION;ROLE=REQ-PARTICIPANT:mailto:maggielee@grand
+ ti.com.tw
+ATTENDEE;RSVP=TRUE;CN=Swaraj.chaturvedi@truechip.net;PARTSTAT=NEEDS-ACTION;
+ ROLE=REQ-PARTICIPANT:mailto:Swaraj.chaturvedi@truechip.net
+ATTENDEE;RSVP=TRUE;CN=Nitin Kishore;PARTSTAT=NEEDS-ACTION;ROLE=REQ-PARTICIP
+ ANT:mailto:nitin@truechip.net
+ATTENDEE;RSVP=TRUE;CN='GTI_Andrew';PARTSTAT=ACCEPTED;ROLE=REQ-PARTICIPANT:m
+ ailto:andrewchiu@grandti.com.tw
+ATTENDEE;RSVP=TRUE;CN=clking@grandti.com.tw;PARTSTAT=NEEDS-ACTION;ROLE=REQ-
+ PARTICIPANT:mailto:clking@grandti.com.tw
+DTSTART;TZID=Asia/Taipei:20270107T153000
+DTEND;TZID=Asia/Taipei:20270107T160000
+TRANSP:OPAQUE
+X-MOZ-INVITED-ATTENDEE:mailto:andrewchiu@grandti.com.tw
+X-MOZ-RECEIVED-SEQUENCE:0
+X-MOZ-RECEIVED-DTSTAMP:20261230T060218Z
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261231T010358Z
+DTSTAMP:20261231T010358Z
+UID:fce36624-74f0-4bff-be40-5f7c4f201b5c
+SUMMARY:Nuvoton &Truechip- USB3.0 Intro and Demo
+PRIORITY:5
+ORGANIZER;CN=gti.members@grandti.com.tw:mailto:gti.members@grandti.com.tw
+ATTENDEE;RSVP=TRUE;CN=andrewchiu@grandti.com.tw;PARTSTAT=ACCEPTED;ROLE=REQ-
+ PARTICIPANT:mailto:andrewchiu@grandti.com.tw
+DTSTART;TZID=Asia/Taipei:20270129T140000
+DTEND;TZID=Asia/Taipei:20270129T153000
+LOCATION:https://grandtechnology.my.webex.com/grandtechnology.my-tc/j.php?M
+ TID=m72b069d64fa668cb4d11144341ddfc8e
+TRANSP:OPAQUE
+SEQUENCE:1798616872
+DESCRIPTION:DUT not confirm yet\, will check again with Nuvoton\n-~-~-~-~-~
+ -~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-\n\n\n\n\n\n加入 WEBEX 會議\nhttps:/
+ /grandtechnology.my.webex.com/grandtechnology.my-tc/j.php?MTID=m72b069d64fa
+ 668cb4d11144341ddfc8e\n會議號（存取碼）： 2641 221 4102\n\n會議
+ 密碼： PhgYdNT3x37（74493683 從電話或視訊系統撥號時）\n\n\n
+ \n點選以從行動裝置加入（僅出席者）\n+65-6703-6949\,\,264122
+ 14102#74493683# tel:%2B65-6703-6949\,\,*01*26412214102%2374493683%23*01* Si
+ ngapore Toll\n有些行動裝置可能會要求出席者輸入純數字密
+ 碼。\n\n\n透過電話加入\n+65-6703-6949 Singapore Toll\n\n全球撥
+ 入號碼\nhttps://grandtechnology.my.webex.com/grandtechnology.my/globalca
+ llin.php?MTID=m644835980ece63ef110d376718b6317f\n\n\n從視訊系統或應
+ 用程式加入\n撥打 sip:26412214102@webex.com\n您也可以撥打 210.4
+ .202.4 並輸入您的會議號。\n\n\n\n\n\n無法加入會議？\nhttps:
+ //collaborationhelp.cisco.com/article/WBX000029055\n\n\n重要聲明：請
+ 注意此 Webex 服務允許錄製階段作業期間傳送的音訊和其
+ 它資訊，錄製的內容可能在法律訴訟中受到調查。加入此
+ 階段作業即表示您自動同意進行此類錄製。若您不同意錄
+ 製，請與主持人討論您的顧慮，或不要加入該階段作業。
+ \n
+X-ALT-DESC;FMTTYPE=text/html:DUT not confirm yet, will check again with Nuv
+ oton<br>-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-<style type="text/css"
+ >\ntable {\n	border-collapse: separate; width =100%;    border: 0;    borde
+ r-spacing: 0;}\n\ntr {\n	line-height: 18px;}\n\na, td {\n	font-size: 14px;	
+ font-family: Arial;	color: #333;	word-wrap: break-word;	word-break: normal;
+ 	padding: 0;}\n\n.title {\n	font-size: 28px;}\n\n.image {\n	width: auto;	ma
+ x-width: auto;}\n\n.footer {\n	width: 604px;}\n\n.main {\n\n}@media screen 
+ and (max-device-width: 800px) {\n	.title {\n		font-size: 22px !important;	}
+ \n	.image {\n		width: auto !important;		max-width: 100% !important;	}\n	.fo
+ oter {\n		width: 100% !important;		max-width: 604px !important\n	}\n	.main 
+ {\n		width: 100% !important;		max-width: 604px !important\n	}\n}\n</style>\
+ n\n<table bgcolor="#FFFFFF" style="padding: 0; margin: 0; border: 0; width:
+  100%;direction:ltr;" align="left">\n	<tr style="height: 28px"><td>&nbsp;</
+ td></tr>\n	<tr>\n		<td align="left" style="padding: 0 20px; margin: 0">\n		
+ 	<!--<table bgcolor="#FFFFFF" style="border: 0px; width: 100%; padding-left
+ : 50px; padding-right: 50px;" align="left" class="main">\n				<tr>\n					<t
+ d align="center" valign="top" >&nbsp;					</td>\n				</tr>\n			</table>-->\
+ n\n\n\n\n\n			<table>\n				<tr>\n					<td>\n						<FONT SIZE="4" COLOR="#66
+ 6666" FACE="arial">到時間後，在這裡加入 Webex 會議。</FONT>\n	
+ 				</td>\n				</tr>\n		</table>\n        \n        <table>\n        	<tr s
+ tyle="line-height: 20px;"><td style="height:20px">&nbsp;</td></tr>\n			<tr>
+ \n				<td style="width:auto!important; ">\n					<table border="0" cellpaddi
+ ng="0" cellspacing="0" style="width:auto;width:auto!important;background-co
+ lor:#00823B; border:0px solid #00823B; border-radius:25px; min-width:160px!
+ important;">\n						<tr>\n							<td align="center" style="padding:10px 36p
+ x;"><a href="https://grandtechnology.my.webex.com/grandtechnology.my-tc/j.p
+ hp?MTID=m72b069d64fa668cb4d11144341ddfc8e" style="color:#FFFFFF; font-size:
+ 20px; text-decoration:none;">加入會議</a></td>\n						</tr>\n					</tab
+ le>\n				</td>\n			</tr>\n		</table>\n		<table>\n			<tr style="line-height:
+  20px;"><td style="height:20px">&nbsp;</td></tr>\n			<tr>\n				<td>\n						
+ <FONT SIZE="3" COLOR="#666666" FACE="arial">更多加入方式：</FONT>\n	
+ 			</td>\n        	</tr>\n            <tr style="line-height: 10px;"><td st
+ yle="height: 10px;">&nbsp;</td></tr>\n        	<tr>\n				<td>\n						<FONT 
+ SIZE="3" COLOR="#666666" FACE="arial">從會議鏈結加入</FONT>\n				</t
+ d>\n        	</tr>\n        	<tr>\n				<td>\n						<FONT SIZE="2" COLOR="#6
+ 66666" FACE="arial"><a href='https://grandtechnology.my.webex.com/grandtech
+ nology.my-tc/j.php?MTID=m72b069d64fa668cb4d11144341ddfc8e' style='color:#00
+ 5E7D;  text-decoration:none; font-family: Arial;font-size: 14px;line-height
+ : 24px;'>https://grandtechnology.my.webex.com/grandtechnology.my-tc/j.php?M
+ TID=m72b069d64fa668cb4d11144341ddfc8e</a></FONT>\n				</td>\n        	</tr>
+ \n        	<tr style="line-height: 20px;"><td style="height:20px">&nbsp;</t
+ d></tr>\n			<tr>\n				<td>\n						<FONT SIZE="3" COLOR="#666666" FACE="aria
+ l">透過會議號加入</FONT>\n				</td>\n        	</tr>\n			<tr>\n				<t
+ d>\n					<FONT SIZE="2" COLOR="#666666" FACE="arial"><span dir="ltr">會議
+ 號（存取碼）：</span> <span dir="auto">2641 221 4102</span></FONT>\n
+ 				</td>\n			</tr>\n		</table>\n		<table><tr><td><FONT SIZE="2" COLOR="#66
+ 6666" FACE="arial">會議密碼：</FONT></td><td><FONT SIZE="2"  COLOR="#6
+ 66666" FACE="arial">PhgYdNT3x37 <span dir="auto">（74493683 從電話或
+ 視訊系統撥號時）</span></FONT></td></tr></table>\n\n <FONT size="2"
+  COLOR="#FF0000" style="font-family: Arial;"></FONT>\n\n&nbsp; <BR><FONT SI
+ ZE="4" FACE="ARIAL"><FONT SIZE="3" COLOR="#666666" FACE="arial">點選以
+ 從行動裝置加入（僅出席者）</FONT> &nbsp; <BR><FONT SIZE="2" CO
+ LOR="#666666" FACE="arial"><a href='tel:%2B65-6703-6949,,*01*26412214102%23
+ 74493683%23*01*' style='color:#005E7D;  text-decoration:none; font-family: 
+ Arial;font-size: 14px;line-height: 24px;'><span dir="auto">+65-6703-6949,,2
+ 6412214102#74493683#</span></a> <span dir="ltr">Singapore Toll</span></FONT
+ > &nbsp; <BR><FONT SIZE="2" COLOR="#666666" FACE="arial">有些行動裝置
+ 可能會要求出席者輸入純數字密碼。</FONT>&nbsp; <BR><BR><FONT
+  SIZE="4" FACE="ARIAL"><FONT SIZE="3" COLOR="#666666" FACE="arial">透過
+ 電話加入</FONT> &nbsp; <BR><FONT SIZE="2" COLOR="#666666" FACE="arial">
+ +65-6703-6949 <span dir="ltr">Singapore Toll</span></FONT> &nbsp; <BR><FONT
+  SIZE="2" COLOR="#666666" FACE="arial"><a href="https://grandtechnology.my.
+ webex.com/grandtechnology.my/globalcallin.php?MTID=m644835980ece63ef110d376
+ 718b6317f" style="text-decoration:none;font-size:14px;color:#005E7D">全球
+ 撥入號碼</a></FONT>&nbsp; <BR><BR>\n\n<table><tr style="line-height: 20
+ px;"><td style="height:20px">&nbsp;</td></tr></table>\n\n<FONT SIZE="4" FAC
+ E="ARIAL"><FONT SIZE="3" COLOR="#666666" FACE="arial">從視訊系統或應
+ 用程式加入</FONT><BR><FONT SIZE="2" COLOR="#666666" FACE="arial" dir="
+ ltr">撥打</FONT> <a href="sip:26412214102@webex.com"><FONT SIZE="2" COLOR
+ ="#005E7D" FACE="arial" dir="auto">26412214102@webex.com</FONT></a>&nbsp; <
+ BR><FONT SIZE="2" COLOR="#666666" FACE="arial">您也可以撥打 210.4.202
+ .4 並輸入您的會議號。</FONT> &nbsp; <BR></FONT>&nbsp; <BR>\n\n	<ta
+ ble><tr style="line-height: 20px"><td style="height:20px">&nbsp;</td></tr><
+ /table>\n	\n\n			<table style="width: 100%;" align="left" class="main">\n  
+               <tr style="height: 20px"><td>&nbsp;</td></tr>\n				<tr>\n				
+ 	<td style="height: 24px; color: #000000; font-family:Arial; font-size: 14p
+ x; line-height: 24px;">需要幫助？請轉至 <a href="https://help.webex
+ .com" style="color:#005E7D; text-decoration:none;">https://help.webex.com</
+ a>\n					</td>\n				</tr>\n                <tr style="height: 44px"><td>&nb
+ sp;</td></tr>\n			</table>\n		</td>\n	</tr>\n</table>\n
+CLASS:PUBLIC
+X-MOZ-RECEIVED-SEQUENCE:1798616872
+X-MOZ-RECEIVED-DTSTAMP:20261230T074752Z
+X-MOZ-GENERATION:1
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20261230T073430Z
+LAST-MODIFIED:20261231T010336Z
+DTSTAMP:20261231T010336Z
+UID:f5d77817-5d0e-40d3-a232-66a095a2d7bb
+SUMMARY:Novatek and Truechip Weekly Meeting
+ORGANIZER;PARTSTAT=NEEDS-ACTION;ROLE=REQ-PARTICIPANT:mailto:maggielee@grand
+ ti.com.tw
+ATTENDEE;CN='GTI_Andrew';PARTSTAT=ACCEPTED;ROLE=REQ-PARTICIPANT:mailto:andr
+ ewchiu@grandti.com.tw
+DTSTART;TZID=Asia/Taipei:20270114T140000
+DTEND;TZID=Asia/Taipei:20270114T150000
+TRANSP:OPAQUE
+DESCRIPTION;ALTREP="data:text/html,%3Cbody%3E%E6%9C%83%E8%AD%B0%20%E9%8F%88
+ %E7%B5%90%3Cbr%3E%0Ahttps%3A%2F%2Fgrandtechnology.my.webex.com%2Fgrandtechn
+ ology.my-tc%2Fj.php%3FMTID%3Dm665c4a034896b774a701f03d39c3a6a9%3Cbr%3E%0A%3
+ Cbr%3E%0A%3C%2Fbody%3E":會議 鏈結\nhttps://grandtechnology.my.webex.com
+ /grandtechnology.my-tc/j.php?MTID=m665c4a034896b774a701f03d39c3a6a9\n\n
+X-MOZ-RECEIVED-SEQUENCE:0
+X-MOZ-RECEIVED-DTSTAMP:20261230T073537Z
+X-MOZ-GENERATION:1
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20261230T073506Z
+LAST-MODIFIED:20261231T010341Z
+DTSTAMP:20261231T010341Z
+UID:041671ce-7bac-4d0a-855e-f4222687bf9f
+SUMMARY:Novatek and Truechip Weekly Meeting
+ORGANIZER;PARTSTAT=NEEDS-ACTION;ROLE=REQ-PARTICIPANT:mailto:maggielee@grand
+ ti.com.tw
+ATTENDEE;RSVP=TRUE;CN='GTI_Andrew';PARTSTAT=ACCEPTED;ROLE=REQ-PARTICIPANT:m
+ ailto:andrewchiu@grandti.com.tw
+DTSTART;TZID=Asia/Taipei:20270121T140000
+DTEND;TZID=Asia/Taipei:20270121T150000
+TRANSP:OPAQUE
+DESCRIPTION;ALTREP="data:text/html,%3Cbody%3E%E6%9C%83%E8%AD%B0%20%E9%8F%88
+ %E7%B5%90%3Cbr%3E%0Ahttps%3A%2F%2Fgrandtechnology.my.webex.com%2Fgrandtechn
+ ology.my-tc%2Fj.php%3FMTID%3Dm665c4a034896b774a701f03d39c3a6a9%3Cbr%3E%0A%3
+ Cbr%3E%0A%3C%2Fbody%3E":會議 鏈結\nhttps://grandtechnology.my.webex.com
+ /grandtechnology.my-tc/j.php?MTID=m665c4a034896b774a701f03d39c3a6a9\n\n
+SEQUENCE:1
+X-MOZ-RECEIVED-SEQUENCE:1
+X-MOZ-RECEIVED-DTSTAMP:20261230T073812Z
+X-MOZ-GENERATION:1
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20261230T073814Z
+LAST-MODIFIED:20261231T010346Z
+DTSTAMP:20261231T010346Z
+UID:be46a2ca-db1e-4204-9903-ce8b8260e685
+SUMMARY:Novatek and Truechip Weekly Meeting
+ORGANIZER;PARTSTAT=NEEDS-ACTION;ROLE=REQ-PARTICIPANT:mailto:maggielee@grand
+ ti.com.tw
+ATTENDEE;RSVP=TRUE;CN='GTI_Andrew';PARTSTAT=ACCEPTED;ROLE=REQ-PARTICIPANT:m
+ ailto:andrewchiu@grandti.com.tw
+DTSTART;TZID=Asia/Taipei:20270128T140000
+DTEND;TZID=Asia/Taipei:20270128T150000
+TRANSP:OPAQUE
+DESCRIPTION;ALTREP="data:text/html,%3Cbody%3E%E6%9C%83%E8%AD%B0%20%E9%8F%88
+ %E7%B5%90%3Cbr%3E%0Ahttps%3A%2F%2Fgrandtechnology.my.webex.com%2Fgrandtechn
+ ology.my-tc%2Fj.php%3FMTID%3Dm665c4a034896b774a701f03d39c3a6a9%3Cbr%3E%0A%3
+ Cbr%3E%0A%3C%2Fbody%3E":會議 鏈結\nhttps://grandtechnology.my.webex.com
+ /grandtechnology.my-tc/j.php?MTID=m665c4a034896b774a701f03d39c3a6a9\n\n
+X-MOZ-INVITED-ATTENDEE:mailto:andrewchiu@grandti.com.tw
+X-MOZ-RECEIVED-SEQUENCE:0
+X-MOZ-RECEIVED-DTSTAMP:20261230T073844Z
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20261230T071110Z
+LAST-MODIFIED:20261231T010352Z
+DTSTAMP:20261231T010352Z
+UID:2a5ef040-ade0-4e5e-98e9-d46671844445
+SUMMARY:Nuvoton and Truechip- USB3.0 Intro and Demo
+ORGANIZER;PARTSTAT=NEEDS-ACTION;ROLE=REQ-PARTICIPANT:mailto:maggielee@grand
+ ti.com.tw
+ATTENDEE;RSVP=TRUE;CN='GTI_Andrew';PARTSTAT=ACCEPTED;ROLE=REQ-PARTICIPANT:m
+ ailto:andrewchiu@grandti.com.tw
+ATTENDEE;RSVP=TRUE;CN=meganchen@grandti.com.tw;PARTSTAT=NEEDS-ACTION;ROLE=R
+ EQ-PARTICIPANT:mailto:meganchen@grandti.com.tw
+DTSTART;TZID=Asia/Taipei:20270129T140000
+DTEND;TZID=Asia/Taipei:20270129T153000
+TRANSP:OPAQUE
+DESCRIPTION;ALTREP="data:text/html,%3Cbody%3E%0A%3Cdiv%3EDear%20All%3A%3C%2
+ Fdiv%3E%0A%3Cdiv%3E%3Cbr%3E%0AHere%20is%20the%20link%20for%20the%20meeting%
+ 20of%20USB%203.0%20between%20Nuvoton%20and%20%0ATruechip.%3C%2Fdiv%3E%0A%3C
+ div%3E%3Cbr%3E%0A%E6%9C%83%E8%AD%B0%20%E9%8F%88%E7%B5%90%3Cbr%3E%0Ahttps%3A
+ %2F%2Fgrandtechnology.my.webex.com%2Fgrandtecayhnology.my-tc%2Fj.php%3FMTID
+ %3Dm72b069d64fa668cb4d11144341ddfc8eaatr%5Ca4yk44'pw0%3C%2Fdiv%3E%0A%3C%2Fb
+ ody%3E":Dear All:\n\nHere is the link for the meeting of USB 3.0 between Nu
+ voton and Truechip.\n\n會議 鏈結\nhttps://grandtechnology.my.webex.com/
+ grandtecayhnology.my-tc/j.php?MTID=m72b069d64fa668cb4d11144341ddfc8eaatr\\a
+ 4yk44'pw0\n
+SEQUENCE:1
+X-MOZ-INVITED-ATTENDEE:mailto:andrewchiu@grandti.com.tw
+X-MOZ-RECEIVED-SEQUENCE:1
+X-MOZ-RECEIVED-DTSTAMP:20261230T074612Z
+END:VEVENT
 END:VCALENDAR
